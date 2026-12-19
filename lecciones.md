@@ -36,3 +36,6 @@ El modelo a veces responde un JSON `{"name":..,"arguments":..}` en content en ve
 
 ## PowerShell 5.1 y argumentos con JSON
 Al pasar JSON a un .exe hay que escapar las comillas como `\"`, y los argumentos con espacios dentro del JSON se parten. Para pruebas usar valores de una sola palabra.
+
+## 2026-12-19 — Error al leer proyectos_activos.md
+El sistema no puede encontrar la ruta especificada. (os error 3)
