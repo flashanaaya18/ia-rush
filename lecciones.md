@@ -30,3 +30,9 @@ Compilar Rust con `RUSTFLAGS="-C link-arg=-Wl,-z,max-page-size=16384"` (`cargo n
 - `run_command` de Antigravity falla si el workspace de la conversación fue borrado. Recrear la carpeta.
 - `pnpm`/`npm` y descargas de crates necesitan salir de la sandbox.
 - JADX: `java -cp jadx-gui-*-all.jar jadx.cli.JadxCLI -d salida archivo.apk`.
+
+## Ollama + qwen2.5-coder:3b escribe la herramienta como texto
+El modelo a veces responde un JSON `{"name":..,"arguments":..}` en content en vez de 	ool_calls. RushAI lo detecta (	ext_tool_call), ejecuta la herramienta y devuelve el resultado como mensaje de usuario. Si falla seguido, usar un modelo mayor (Gemini o Groq).
+
+## PowerShell 5.1 y argumentos con JSON
+Al pasar JSON a un .exe hay que escapar las comillas como `\"`, y los argumentos con espacios dentro del JSON se parten. Para pruebas usar valores de una sola palabra.
