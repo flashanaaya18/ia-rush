@@ -54,3 +54,6 @@ El sistema no puede encontrar la ruta especificada. (os error 3)
 
 ## 2026-12-19 — Error al leer proyectos_activos.md
 El sistema no puede encontrar la ruta especificada. (os error 3)
+
+## 2026-12-19 — Error al leer proyectos_activos.md
+El sistema no puede encontrar la ruta especificada. (os error 3)
